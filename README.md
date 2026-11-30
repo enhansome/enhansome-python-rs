@@ -35,52 +35,52 @@
 
 ## Arrow & Columnar Data
 
-* [arro3](https://github.com/kylebarron/arro3) ⭐ 270 | 🐛 22 | 🌐 Rust | 📅 2026-11-26 - A minimal Python library for Apache Arrow, binding to the Rust Arrow crate.
+* [arro3](https://github.com/kylebarron/arro3) ⭐ 270 | 🐛 19 | 🌐 Rust | 📅 2026-11-30 - A minimal Python library for Apache Arrow, binding to the Rust Arrow crate.
 
 ## Bioinformatics & Astronomy
 
-* [satkit](https://github.com/ssmichael1/satkit) ⭐ 99 | 🐛 5 | 🌐 Rust | 📅 2026-11-28 - Satellite and orbital mechanics toolkit for astrodynamics calculations including orbit propagation and coordinate transformations.
-* [bed-reader](https://github.com/fastlmm/bed-reader) ⭐ 87 | 🐛 3 | 🌐 Rust | 📅 2026-11-29 - Read and write the PLINK BED format, simply and efficiently.
+* [satkit](https://github.com/ssmichael1/satkit) ⭐ 99 | 🐛 2 | 🌐 Rust | 📅 2026-11-29 - Satellite and orbital mechanics toolkit for astrodynamics calculations including orbit propagation and coordinate transformations.
+* [bed-reader](https://github.com/fastlmm/bed-reader) ⭐ 87 | 🐛 3 | 🌐 Rust | 📅 2026-11-30 - Read and write the PLINK BED format, simply and efficiently.
 * [mocpy](https://github.com/cds-astro/mocpy) ⭐ 78 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Astronomical Python library for describing coverage regions on the unit sphere.
 * [haem](https://github.com/BooleanCat/haem) ⭐ 18 | 🐛 6 | 🌐 Python | 📅 2026-06-29 - A Python library for working on bioinformatics problems.
 
 ## Cloud Storage
 
-* [opendal](https://github.com/apache/opendal) ⭐ 5,511 | 🐛 108 | 🌐 Rust | 📅 2026-11-29 - Apache OpenDAL: unified data access layer for all storage services.
-* [obstore](https://github.com/developmentseed/obstore) ⭐ 845 | 🐛 66 | 🌐 Python | 📅 2026-11-25 - High-throughput Python interface to S3, GCS, and Azure Storage.
+* [opendal](https://github.com/apache/opendal) ⭐ 5,514 | 🐛 115 | 🌐 Rust | 📅 2026-11-30 - Apache OpenDAL: unified data access layer for all storage services.
+* [obstore](https://github.com/developmentseed/obstore) ⭐ 846 | 🐛 66 | 🌐 Python | 📅 2026-11-25 - High-throughput Python interface to S3, GCS, and Azure Storage.
 
 ## Cryptography & Hashing
 
-* [cryptography](https://github.com/pyca/cryptography) ⭐ 7,865 | 🐛 55 | 🌐 Python | 📅 2026-11-29 - The standard Python cryptographic library, with performance-critical parts in Rust.
+* [cryptography](https://github.com/pyca/cryptography) ⭐ 7,868 | 🐛 55 | 🌐 Python | 📅 2026-11-30 - The standard Python cryptographic library, with performance-critical parts in Rust.
 * [blake3-py](https://github.com/oconnor663/blake3-py) ⭐ 208 | 🐛 5 | 🌐 Python | 📅 2026-11-01 - Python bindings for the BLAKE3 cryptographic hash function.
 * [johnnycanencrypt](https://github.com/kushaldas/johnnycanencrypt) ⭐ 53 | 🐛 2 | 🌐 Rust | 📅 2026-02-05 - OpenPGP library with Yubikey support.
 
 ## Data Processing & DataFrames
 
-* [pathway](https://github.com/pathwaycom/pathway) ⭐ 61,945 | 🐛 39 | 🌐 Python | 📅 2026-11-29 - Performant Python ETL framework with a Rust runtime.
-* [polars](https://github.com/pola-rs/polars) ⭐ 40,580 | 🐛 2,879 | 🌐 Rust | 📅 2026-11-29 - DataFrame library with lazy evaluation and parallel execution.
-* [sail](https://github.com/lakehq/sail) ⭐ 3,510 | 🐛 315 | 🌐 Rust | 📅 2026-11-29 - Unifying stream, batch, and AI workloads with Apache Spark compatibility.
-* [delta-rs](https://github.com/delta-io/delta-rs) ⭐ 3,381 | 🐛 195 | 🌐 Rust | 📅 2026-11-29 - Native Rust library for Delta Lake with Python bindings (`deltalake` on PyPI).
-* [connector-x](https://github.com/sfu-db/connector-x) ⭐ 2,664 | 🐛 172 | 🌐 Rust | 📅 2026-11-28 - Fastest library to load data from databases into DataFrames.
-* [datafusion-python](https://github.com/apache/datafusion-python) ⭐ 612 | 🐛 142 | 🌐 Python | 📅 2026-11-24 - Python bindings for Apache DataFusion, an in-memory query engine.
+* [pathway](https://github.com/pathwaycom/pathway) ⭐ 61,939 | 🐛 39 | 🌐 Python | 📅 2026-11-30 - Performant Python ETL framework with a Rust runtime.
+* [polars](https://github.com/pola-rs/polars) ⭐ 40,602 | 🐛 2,884 | 🌐 Rust | 📅 2026-11-30 - DataFrame library with lazy evaluation and parallel execution.
+* [sail](https://github.com/lakehq/sail) ⭐ 3,516 | 🐛 316 | 🌐 Rust | 📅 2026-11-30 - Unifying stream, batch, and AI workloads with Apache Spark compatibility.
+* [delta-rs](https://github.com/delta-io/delta-rs) ⭐ 3,381 | 🐛 195 | 🌐 Rust | 📅 2026-11-30 - Native Rust library for Delta Lake with Python bindings (`deltalake` on PyPI).
+* [connector-x](https://github.com/sfu-db/connector-x) ⭐ 2,665 | 🐛 176 | 🌐 Rust | 📅 2026-11-28 - Fastest library to load data from databases into DataFrames.
+* [datafusion-python](https://github.com/apache/datafusion-python) ⭐ 612 | 🐛 142 | 🌐 Python | 📅 2026-11-29 - Python bindings for Apache DataFusion, an in-memory query engine.
 * [hudi-rs](https://github.com/apache/hudi-rs) ⭐ 283 | 🐛 174 | 🌐 Rust | 📅 2026-11-27 - Native Rust implementation for Apache Hudi with Python bindings.
 
 ## Date & Time
 
-* [pendulum](https://github.com/python-pendulum/pendulum) ⭐ 6,685 | 🐛 311 | 🌐 Python | 📅 2026-10-26 - Python datetimes made easy; performance-critical parts rewritten from C to Rust in v3.
-* [whenever](https://github.com/ariebovenberg/whenever) ⭐ 2,417 | 🐛 7 | 🌐 Python | 📅 2026-11-29 - Typed and DST-safe datetimes for Python.
+* [pendulum](https://github.com/python-pendulum/pendulum) ⭐ 6,686 | 🐛 312 | 🌐 Python | 📅 2026-10-26 - Python datetimes made easy; performance-critical parts rewritten from C to Rust in v3.
+* [whenever](https://github.com/ariebovenberg/whenever) ⭐ 2,417 | 🐛 7 | 🌐 Python | 📅 2026-11-30 - Typed and DST-safe datetimes for Python.
 
 ## Data Structures
 
 * [fastuuid](https://github.com/thedrow/fastuuid) ⭐ 189 | 🐛 16 | 🌐 Python | 📅 2025-10-19 - Python bindings to Rust's UUID library.
 * [fastbloom](https://github.com/yankun1992/fastbloom) ⭐ 115 | 🐛 6 | 🌐 Rust | 📅 2025-09-01 - A fast bloom filter and counting bloom filter.
-* [pyochain](https://github.com/OutSquareCapital/pyochain) ⭐ 79 | 🐛 22 | 🌐 Python | 📅 2026-11-29 - Iterator, sorted containers, Result, Option, ABCs and more, written in Rust, for Python.
-* [rpds-py](https://github.com/crate-py/rpds) ⭐ 70 | 🐛 3 | 🌐 Python | 📅 2026-11-25 - Python bindings to the Rust rpds crate for persistent data structures.
+* [pyochain](https://github.com/OutSquareCapital/pyochain) ⭐ 79 | 🐛 22 | 🌐 Python | 📅 2026-11-30 - Iterator, sorted containers, Result, Option, ABCs and more, written in Rust, for Python.
+* [rpds-py](https://github.com/crate-py/rpds) ⭐ 70 | 🐛 5 | 🌐 Python | 📅 2026-11-30 - Python bindings to the Rust rpds crate for persistent data structures.
 
 ## File Watching & System Utilities
 
 * [watchfiles](https://github.com/samuelcolvin/watchfiles) ⭐ 2,568 | 🐛 56 | 🌐 Python | 📅 2026-11-22 - Simple, modern, fast file watching and code reload, powered by Rust's `notify` crate.
-* [cramjam](https://github.com/milesgranger/cramjam) ⭐ 130 | 🐛 9 | 🌐 Rust | 📅 2026-11-29 - Thin Python bindings to de/compression algorithms (snappy, brotli, lz4, zstd, etc.).
+* [cramjam](https://github.com/milesgranger/cramjam) ⭐ 131 | 🐛 9 | 🌐 Rust | 📅 2026-11-29 - Thin Python bindings to de/compression algorithms (snappy, brotli, lz4, zstd, etc.).
 
 ## Finance
 
@@ -95,35 +95,35 @@
 
 ## Graph Libraries
 
-* [rustworkx](https://github.com/Qiskit/rustworkx) ⭐ 1,790 | 🐛 134 | 🌐 Rust | 📅 2026-11-25 - A high-performance Python graph library (originally created for Qiskit).
+* [rustworkx](https://github.com/Qiskit/rustworkx) ⭐ 1,792 | 🐛 134 | 🌐 Rust | 📅 2026-11-25 - A high-performance Python graph library (originally created for Qiskit).
 
 ## HTTP Clients
 
 * [rnet](https://github.com/0x676e67/rnet) ⭐ 1,532 | 🐛 12 | 🌐 Python | 📅 2026-11-24 - Asynchronous Python HTTP client powered by Rust.
-* [primp](https://github.com/deedy5/primp) ⭐ 638 | 🐛 6 | 🌐 Rust | 📅 2026-09-13 - Fast HTTP client that can impersonate browsers by mimicking TLS/JA3/HTTP2 fingerprints.
+* [primp](https://github.com/deedy5/primp) ⭐ 639 | 🐛 6 | 🌐 Rust | 📅 2026-09-13 - Fast HTTP client that can impersonate browsers by mimicking TLS/JA3/HTTP2 fingerprints.
 * [pyreqwest](https://github.com/MarkusSintonen/pyreqwest) ⭐ 408 | 🐛 4 | 🌐 Python | 📅 2026-11-26 - Fast HTTP client built on Rust's reqwest library with async/sync support and full type safety.
 
 ## Linting, Formatting & Type Checking
 
-* [ruff](https://github.com/astral-sh/ruff) ⭐ 51,573 | 🐛 2,386 | 🌐 Rust | 📅 2026-11-29 - An extremely fast Python linter and code formatter.
-* [ty](https://github.com/astral-sh/ty) ⭐ 20,173 | 🐛 1,012 | 🌐 Python | 📅 2026-11-29 - An extremely fast Python type checker and language server by Astral.
-* [pyrefly](https://github.com/facebook/pyrefly) ⭐ 7,271 | 🐛 515 | 🌐 Rust | 📅 2026-11-29 - A fast Python type checker and language server from Meta.
+* [ruff](https://github.com/astral-sh/ruff) ⭐ 51,609 | 🐛 2,323 | 🌐 Rust | 📅 2026-11-30 - An extremely fast Python linter and code formatter.
+* [ty](https://github.com/astral-sh/ty) ⭐ 20,173 | 🐛 1,009 | 🌐 Python | 📅 2026-11-30 - An extremely fast Python type checker and language server by Astral.
+* [pyrefly](https://github.com/facebook/pyrefly) ⭐ 7,274 | 🐛 508 | 🌐 Rust | 📅 2026-11-30 - A fast Python type checker and language server from Meta.
 * [pylyzer](https://github.com/mtshiba/pylyzer) ⭐ 2,851 | 🐛 10 | 🌐 Rust | 📅 2025-05-10 - A fast static type checker and language server for Python, over 100x faster than Pyright.
-* [rumdl](https://github.com/rvben/rumdl) ⭐ 1,711 | 🐛 15 | 🌐 Rust | 📅 2026-11-29 - A high-performance Markdown linter and formatter written in Rust.
-* [zuban](https://github.com/zubanls/zuban) ⭐ 1,252 | 🐛 71 | 🌐 Rust | 📅 2026-11-27 - A high-performance Python language server and type checker with PyRight-like and Mypy-compatible modes.
+* [rumdl](https://github.com/rvben/rumdl) ⭐ 1,717 | 🐛 11 | 🌐 Rust | 📅 2026-11-30 - A high-performance Markdown linter and formatter written in Rust.
+* [zuban](https://github.com/zubanls/zuban) ⭐ 1,253 | 🐛 73 | 🌐 Rust | 📅 2026-11-30 - A high-performance Python language server and type checker with PyRight-like and Mypy-compatible modes.
 
 ## Miscellaneous
 
-* [pyxel](https://github.com/kitao/pyxel) ⭐ 18,682 | 🐛 3 | 🌐 Rust | 📅 2026-11-28 - A retro game engine for Python, with core written in Rust.
+* [pyxel](https://github.com/kitao/pyxel) ⭐ 18,684 | 🐛 3 | 🌐 Rust | 📅 2026-11-28 - A retro game engine for Python, with core written in Rust.
 * [pycrdt](https://github.com/jupyter-server/pycrdt) ⭐ 212 | 🐛 29 | 🌐 Python | 📅 2026-11-25 - Python bindings for the Yrs Rust CRDT implementation (collaborative editing).
-* [ry](https://github.com/jessekrubin/ry) ⭐ 79 | 🐛 13 | 🌐 Rust | 📅 2026-11-28 - Collection of Python bindings to Rust crates providing utilities for async HTTP, datetime, file I/O, and compression.
+* [ry](https://github.com/jessekrubin/ry) ⭐ 79 | 🐛 14 | 🌐 Rust | 📅 2026-11-30 - Collection of Python bindings to Rust crates providing utilities for async HTTP, datetime, file I/O, and compression.
 
 ## Package Management & Tooling
 
-* [uv](https://github.com/astral-sh/uv) ⭐ 92,714 | 🐛 3,105 | 🌐 Rust | 📅 2026-11-28 - An extremely fast Python package and project manager. 10-100x faster than pip, replaces pip-tools, poetry, pyenv, pipx, and virtualenv in a single tool.
-* [prek](https://github.com/j178/prek) ⭐ 8,874 | 🐛 41 | 🌐 Rust | 📅 2026-11-29 - A fast Rust-based reimplementation of the pre-commit framework for managing Git hooks.
-* [pixi](https://github.com/prefix-dev/pixi) ⭐ 8,025 | 🐛 600 | 🌐 Rust | 📅 2026-11-26 - A fast conda/pip package manager.
-* [maturin](https://github.com/PyO3/maturin) ⭐ 5,944 | 🐛 60 | 🌐 Rust | 📅 2026-11-29 - Build and publish Rust-based Python packages with pyo3, cffi, and uniffi bindings.
+* [uv](https://github.com/astral-sh/uv) ⭐ 92,774 | 🐛 3,136 | 🌐 Rust | 📅 2026-11-30 - An extremely fast Python package and project manager. 10-100x faster than pip, replaces pip-tools, poetry, pyenv, pipx, and virtualenv in a single tool.
+* [prek](https://github.com/j178/prek) ⭐ 8,877 | 🐛 41 | 🌐 Rust | 📅 2026-11-30 - A fast Rust-based reimplementation of the pre-commit framework for managing Git hooks.
+* [pixi](https://github.com/prefix-dev/pixi) ⭐ 8,028 | 🐛 596 | 🌐 Rust | 📅 2026-11-30 - A fast conda/pip package manager.
+* [maturin](https://github.com/PyO3/maturin) ⭐ 5,955 | 🐛 62 | 🌐 Rust | 📅 2026-11-29 - Build and publish Rust-based Python packages with pyo3, cffi, and uniffi bindings.
 
 ## Profiling
 
@@ -131,13 +131,13 @@
 
 ## Rust-Python Interop
 
-* [RustPython](https://github.com/RustPython/RustPython) ⭐ 22,513 | 🐛 324 | 🌐 Rust | 📅 2026-11-29 - A Python 3 interpreter written entirely in Rust.
-* [PyO3](https://github.com/PyO3/pyo3) ⭐ 16,407 | 🐛 405 | 🌐 Rust | 📅 2026-11-29 - Rust bindings for the Python interpreter. The foundation for most projects on this list.
-* [setuptools-rust](https://github.com/PyO3/setuptools-rust) ⭐ 683 | 🐛 16 | 🌐 Python | 📅 2026-11-29 - Setuptools plugin for Rust extensions.
+* [RustPython](https://github.com/RustPython/RustPython) ⭐ 22,514 | 🐛 322 | 🌐 Rust | 📅 2026-11-30 - A Python 3 interpreter written entirely in Rust.
+* [PyO3](https://github.com/PyO3/pyo3) ⭐ 16,420 | 🐛 404 | 🌐 Rust | 📅 2026-11-30 - Rust bindings for the Python interpreter. The foundation for most projects on this list.
+* [setuptools-rust](https://github.com/PyO3/setuptools-rust) ⭐ 683 | 🐛 8 | 🌐 Python | 📅 2026-11-30 - Setuptools plugin for Rust extensions.
 
 ## Scientific Computing
 
-* [river](https://github.com/online-ml/river) ⭐ 6,157 | 🐛 94 | 🌐 Python | 📅 2026-11-22 - Online machine learning in Python; computationally heavy algorithms in Rust.
+* [river](https://github.com/online-ml/river) ⭐ 6,161 | 🐛 93 | 🌐 Python | 📅 2026-11-30 - Online machine learning in Python; computationally heavy algorithms in Rust.
 * [radiate](https://github.com/pkalivas/radiate) ⭐ 258 | 🐛 0 | 🌐 Rust | 📅 2026-11-28 - A high-performance evolution engine for genetic programming and evolutionary algorithms.
 * [feos](https://github.com/feos-org/feos) ⭐ 206 | 🐛 19 | 🌐 Rust | 📅 2026-11-25 - Lightning fast thermodynamic modeling with a fully developed Python interface.
 * [forust](https://github.com/jinlow/forust) ⭐ 101 | 🐛 9 | 🌐 Rust | 📅 2026-11-12 - A lightweight gradient boosted decision tree library.
@@ -145,8 +145,8 @@
 
 ## Search & Indexing
 
-* [tantivy-py](https://github.com/quickwit-oss/tantivy-py) ⭐ 436 | 🐛 12 | 🌐 Rust | 📅 2026-11-25 - Python bindings for Tantivy, a full-text search engine library (Lucene alternative).
-* [ahocorasick\_rs](https://github.com/G-Research/ahocorasick_rs/) ⭐ 236 | 🐛 16 | 🌐 Python | 📅 2026-11-23 - Fast multi-pattern string search using the Aho-Corasick algorithm, 1.5-7x faster than alternatives.
+* [tantivy-py](https://github.com/quickwit-oss/tantivy-py) ⭐ 436 | 🐛 12 | 🌐 Rust | 📅 2026-11-30 - Python bindings for Tantivy, a full-text search engine library (Lucene alternative).
+* [ahocorasick\_rs](https://github.com/G-Research/ahocorasick_rs/) ⭐ 237 | 🐛 16 | 🌐 Python | 📅 2026-11-23 - Fast multi-pattern string search using the Aho-Corasick algorithm, 1.5-7x faster than alternatives.
 * [ruosh](https://github.com/AiDinho/ruosh) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-04-25 - A pythonic  full-text search library with a  Whoosh-like API, but the search engine underneath is Tantivy.
 
 ## Security
@@ -157,7 +157,7 @@
 
 * [orjson](https://github.com/ijl/orjson) ⭐ 8,293 | 🐛 0 | 🌐 Python | 📅 2026-10-07 - Fast, correct JSON library supporting dataclasses, datetimes, and numpy.
 * [jiter](https://github.com/pydantic/jiter) ⭐ 577 | 🐛 29 | 🌐 Rust | 📅 2026-11-20 - Fast iterable JSON parser, used by pydantic and the OpenAI Python SDK.
-* [ormsgpack](https://github.com/aviramha/ormsgpack) ⭐ 406 | 🐛 8 | 🌐 Rust | 📅 2026-11-26 - Fast MessagePack serialization/deserialization, derived from orjson.
+* [ormsgpack](https://github.com/aviramha/ormsgpack) ⭐ 406 | 🐛 4 | 🌐 Rust | 📅 2026-11-30 - Fast MessagePack serialization/deserialization, derived from orjson.
 * [lp\_parser\_rs](https://github.com/dandxy89/lp_parser_rs) ⭐ 5 | 🐛 0 | 🌐 Mathematical Programming System | 📅 2026-11-27 - Parser for Linear Programming files supporting IBM CPLEX, FICO Xpress, Gurobi, and Mosek formats.
 
 ## Sorting
@@ -166,22 +166,22 @@
 
 ## Testing
 
-* [supercov](https://github.com/supercorp-ai/supercov) ⭐ 174 | 🐛 3 | 🌐 Rust | 📅 2026-11-29 - Line, branch and MC/DC coverage per test for pytest and unittest runs, measured by a Rust CLI installed from PyPI.
+* [supercov](https://github.com/supercorp-ai/supercov) ⭐ 175 | 🐛 6 | 🌐 Rust | 📅 2026-11-30 - Line, branch and MC/DC coverage per test for pytest and unittest runs, measured by a Rust CLI installed from PyPI.
 
 ## Tokenization & ML
 
-* [tiktoken](https://github.com/openai/tiktoken) ⭐ 19,743 | 🐛 163 | 🌐 Python | 📅 2026-11-08 - A fast BPE tokenizer for use with OpenAI's models.
-* [tokenizers](https://github.com/huggingface/tokenizers) ⭐ 11,340 | 🐛 207 | 🌐 Rust | 📅 2026-11-29 - Hugging Face's fast tokenizer library with Python bindings.
-* [safetensors](https://github.com/huggingface/safetensors) ⭐ 4,022 | 🐛 152 | 🌐 Rust | 📅 2026-11-27 - A safe and fast format for storing and loading tensors.
+* [tiktoken](https://github.com/openai/tiktoken) ⭐ 19,750 | 🐛 163 | 🌐 Python | 📅 2026-11-08 - A fast BPE tokenizer for use with OpenAI's models.
+* [tokenizers](https://github.com/huggingface/tokenizers) ⭐ 11,354 | 🐛 212 | 🌐 Rust | 📅 2026-11-30 - Hugging Face's fast tokenizer library with Python bindings.
+* [safetensors](https://github.com/huggingface/safetensors) ⭐ 4,031 | 🐛 154 | 🌐 Rust | 📅 2026-11-27 - A safe and fast format for storing and loading tensors.
 
 ## Validation & Data Modeling
 
 * [pydantic-core](https://github.com/pydantic/pydantic-core) ⚠️ Archived - Core validation logic for pydantic, written in Rust.
-* [jsonschema-rs](https://github.com/Stranger6667/jsonschema) ⭐ 839 | 🐛 10 | 🌐 Rust | 📅 2026-11-29 - A high-performance JSON Schema validator.
+* [jsonschema-rs](https://github.com/Stranger6667/jsonschema) ⭐ 839 | 🐛 17 | 🌐 Rust | 📅 2026-11-30 - A high-performance JSON Schema validator.
 
 ## Visualization
 
-* [rerun](https://github.com/rerun-io/rerun) ⭐ 11,881 | 🐛 1,246 | 🌐 Rust | 📅 2026-11-28 - Visualize streams of multimodal data. Built in Rust with a Python SDK.
+* [rerun](https://github.com/rerun-io/rerun) ⭐ 11,894 | 🐛 1,246 | 🌐 Rust | 📅 2026-11-30 - Visualize streams of multimodal data. Built in Rust with a Python SDK.
 
 ## Web Frameworks & Servers
 
@@ -190,8 +190,8 @@
 
 ## Web Scraping & HTML
 
-* [selectolax](https://github.com/rushter/selectolax) ⭐ 1,718 | 🐛 3 | 🌐 Python | 📅 2026-11-10 - Fast HTML5 parser with CSS selectors, using Rust's html5ever engine.
-* [css-inline](https://github.com/Stranger6667/css-inline) ⭐ 323 | 🐛 11 | 🌐 Rust | 📅 2026-11-29 - CSS inlining implemented in Rust, for fast HTML email preparation.
+* [selectolax](https://github.com/rushter/selectolax) ⭐ 1,719 | 🐛 3 | 🌐 Python | 📅 2026-11-10 - Fast HTML5 parser with CSS selectors, using Rust's html5ever engine.
+* [css-inline](https://github.com/Stranger6667/css-inline) ⭐ 323 | 🐛 10 | 🌐 Rust | 📅 2026-11-29 - CSS inlining implemented in Rust, for fast HTML email preparation.
 * [markupever](https://github.com/awolverp/markupever) ⭐ 41 | 🐛 1 | 🌐 Rust | 📅 2026-11-16 - High-performance HTML and XML parser with CSS selector support built on Rust's html5ever engine.
 * [html-py-ever](https://github.com/SimonSapin/html5ever-python) ⚠️ Archived - Fast HTML parsing and CSS selecting via html5ever.
 * [html2text-rs](https://github.com/deedy5/html2text_rs) ⭐ 19 | 🐛 2 | 🌐 Rust | 📅 2026-04-23 - Python library for converting HTML to markup or plain text.
@@ -221,4 +221,4 @@ Contributions welcome! Please read the [contributing guidelines](CONTRIBUTING.md
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
